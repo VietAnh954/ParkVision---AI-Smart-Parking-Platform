@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-StupidParkingApplication<StupidParking-BE_SM_PARKING-main>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "nckh.felix.StupidParking.StupidParkingApplication",
+            "projectName": "StupidParking-BE_SM_PARKING-main",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
